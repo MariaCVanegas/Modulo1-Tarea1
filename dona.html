@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="imagenes/logo.svg" type="image/svg+xml">
+  <title>Pliegues que Viajan | Dona</title>
+  <meta name="description" content="Elige tu nivel de donación y la figura de origami que quieres recibir para ayudar a los niños del colegio Calatrava a ir a su campamento de arte.">
+</head>
+<body>
+
+  <header>
+    <p><a href="index.html"><img src="imagenes/logo.svg" alt="" width="48" height="48"> Pliegues que Viajan</a></p>
+    <p>Los niños de 3.º y 4.º de primaria del colegio Calatrava hacen origami para irse de campamento</p>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyecto.html">El proyecto</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="dona.html">Dona</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Dona al campamento</h1>
+    <p>Elige un nivel de la tabla y rellena el formulario. Si no llegamos a la meta, te devolvemos tu donación completa.</p>
+
+    <section>
+      <h2>Recompensas</h2>
+      <table>
+        <caption>Niveles de donación y figura que recibes en cada uno</caption>
+        <tr>
+          <th>Nivel</th>
+          <th>Donación mínima</th>
+          <th>Recompensa</th>
+          <th>Plazas</th>
+        </tr>
+        <tr>
+          <td>Grulla</td>
+          <td>10 €</td>
+          <td>Una grulla de origami</td>
+          <td>Ilimitadas</td>
+        </tr>
+        <tr>
+          <td>Dragón</td>
+          <td>25 €</td>
+          <td>Un dragón de origami</td>
+          <td>100</td>
+        </tr>
+        <tr>
+          <td>Kusudama</td>
+          <td>50 €</td>
+          <td>Una kusudama pequeña</td>
+          <td>40</td>
+        </tr>
+        <tr>
+          <td>Kusudama Gigante</td>
+          <td>100 €</td>
+          <td>Una kusudama grande</td>
+          <td>10</td>
+        </tr>
+        <tr>
+          <td>Geómetra</td>
+          <td>150 €</td>
+          <td>Cinco tetraedros cruzados</td>
+          <td>5</td>
+        </tr>
+      </table>
+      <p>Puedes ver todas las figuras en la <a href="galeria.html">galería</a>.</p>
+    </section>
+
+    <section>
+      <h2>Haz tu donación</h2>
+      <form method="post">
+
+        <fieldset>
+          <legend>Tus datos</legend>
+          <div>
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+          </div>
+          <div>
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div>
+            <label for="telefono">Teléfono (opcional):</label>
+            <input type="tel" id="telefono" name="telefono">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Elige tu recompensa</legend>
+          <div>
+            <input type="radio" id="rec-grulla" name="recompensa" value="grulla" required>
+            <label for="rec-grulla">Grulla (desde 10 €)</label>
+          </div>
+          <div>
+            <input type="radio" id="rec-dragon" name="recompensa" value="dragon">
+            <label for="rec-dragon">Dragón (desde 25 €)</label>
+          </div>
+          <div>
+            <input type="radio" id="rec-kusudama" name="recompensa" value="kusudama">
+            <label for="rec-kusudama">Kusudama (desde 50 €)</label>
+          </div>
+          <div>
+            <input type="radio" id="rec-kusudama-gigante" name="recompensa" value="kusudama-gigante">
+            <label for="rec-kusudama-gigante">Kusudama Gigante (desde 100 €)</label>
+          </div>
+          <div>
+            <input type="radio" id="rec-geometra" name="recompensa" value="geometra">
+            <label for="rec-geometra">Geómetra (desde 150 €)</label>
+          </div>
+          <div>
+            <input type="radio" id="rec-ninguna" name="recompensa" value="ninguna">
+            <label for="rec-ninguna">Sin recompensa: quiero donar sin recibir nada a cambio</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Tu donación</legend>
+          <div>
+            <label for="importe">Importe en euros:</label>
+            <input type="number" id="importe" name="importe" min="5" max="1000" required>
+          </div>
+        </fieldset>
+
+        <input type="submit" value="Enviar donación">
+      </form>
+    </section>
+
+    <aside>
+      <h2>Preguntas frecuentes</h2>
+      <h3>¿Qué pasa si no se alcanza la meta?</h3>
+      <p>Te devolvemos tu donación completa.</p>
+      <h3>¿Cuándo recibiré mi figura?</h3>
+      <p>Antes del viaje, en abril de 2027.</p>
+      <h3>¿Puedo donar sin elegir recompensa?</h3>
+      <p>Sí, marca la opción «Sin recompensa» en el formulario.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Contacto: <a href="mailto:hola@plieguesqueviajan.example">hola@plieguesqueviajan.example</a></p>
+    <p>© 2026 Pliegues que Viajan. Proyecto académico ficticio.</p>
+  </footer>
+
+</body>
+</html>

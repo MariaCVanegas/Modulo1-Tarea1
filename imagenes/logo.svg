@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Palomita de origami: cada triángulo es un pliegue.
+       El borde blanco (stroke) separa los pliegues entre sí -->
+  <polygon points="17,15 27,13 30,35" fill="#f4a3b4" stroke="#ffffff" stroke-width="1.2"/>
+  <polygon points="23,9 37,19 30,36" fill="#e85d75" stroke="#ffffff" stroke-width="1.2"/>
+  <polygon points="37,19 45,41 19,52" fill="#c43c55" stroke="#ffffff" stroke-width="1.2"/>
+  <polygon points="7,47 24,43 19,52" fill="#8f2a3d" stroke="#ffffff" stroke-width="1.2"/>
+  <polygon points="41,30 51,25 45,41" fill="#c43c55" stroke="#ffffff" stroke-width="1.2"/>
+  <polygon points="51,25 58,34 46,34" fill="#e85d75" stroke="#ffffff" stroke-width="1.2"/>
+</svg>
